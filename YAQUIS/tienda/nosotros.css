@@ -1,0 +1,44 @@
+/* YAQUI'S BURGER - NOSOTROS PAGE STYLES */
+
+.nosotros-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.nosotros-content h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 3.5rem;
+  margin: 10px 0 25px;
+  font-weight: 800;
+  color: var(--darker);
+}
+
+.nosotros-content p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 50px;
+  line-height: 1.8;
+}
+
+.image-container {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition);
+}
+
+.image-container:hover {
+  transform: scale(1.02);
+}
+
+.image-container img {
+  width: 100%;
+  display: block;
+  transition: var(--transition);
+}
+
+.image-container:hover img {
+  transform: scale(1.05);
+}

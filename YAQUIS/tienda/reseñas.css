@@ -1,0 +1,52 @@
+/* YAQUI'S BURGER - REVIEWS PAGE STYLES */
+
+.reseñas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.review-card {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 28px;
+  border: 1px solid #eee;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+}
+
+.stars {
+  color: #ffc107;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.review-text {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.review-author {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--darker);
+  display: block;
+}
+
+.review-author::before {
+  content: "— ";
+  color: var(--primary);
+}
